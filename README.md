@@ -1,4 +1,4 @@
-<a href="https://sksenapati007.github.io/shubhendukumars/">
+<a href="https://catchshubu.dev">
  
 ![github_image](github_image.png)
  
