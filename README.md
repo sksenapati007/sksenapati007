@@ -87,7 +87,7 @@
 ![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sksenapati007&theme=dracula)
 ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sksenapati007&theme=dracula)
 ![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sksenapati007&theme=dracula)
-[![trophy](https://github-profile-trophy.vercel.app/?username=sksenapati007)](https://github.com/sksenapati007/github-profile-trophy)  
+<!--  ![](https://github-profile-trophy.vercel.app/?username=sksenapati007) -->
   
 </div>
 </details>
