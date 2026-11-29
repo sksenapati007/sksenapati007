@@ -55,10 +55,6 @@ I'm a Product Engineer with 6+ years of building fintech payments, real-time mes
 
 **Product and design:** ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![CSPO](https://img.shields.io/badge/Scrum-CSPO-1F6FEB?style=flat-square) ![WCAG 2.2 AA](https://img.shields.io/badge/Accessibility-WCAG_2.2_AA-2DA44E?style=flat-square)
 
-## Right now
-
-- Building AI agents that do real work on throwaway cloud machines, using Fly.io Sprites and open models.
-
 <details>
 <summary><b>GitHub stats</b></summary>
 <br>
