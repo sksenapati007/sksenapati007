@@ -1,104 +1,68 @@
 <a href="https://catchshubu.dev">
- 
-![github_image](github_image.png)
- 
- </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" alt="Shubhendu Kumar Senapati, Product Engineer: product, design and code. Dubai, UAE." width="100%">
+  </picture>
+</a>
 
-## Hi there 👋 Welcome to My Github Folio
+### I take products from a fuzzy problem to something shipped and used.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=200&random=false&width=435&lines=A+Volunteer;A+Freelancer;A+Software+Developer;A+Designer;A+Full+Stack+Developer" alt="Typing SVG" />
+I'm a Product Engineer with 6+ years of building fintech payments, real-time messaging and Smart TV apps. I write the spec, design the interface and build the full stack, so nothing gets lost in a hand-off. CSPO certified.
 
+**Open to work:** Senior Product Engineer and Full-Stack roles, remote or in the UAE, EU, South Asia or Southeast Asia.
 
-- 🔭 I’m a builder
-- 🌱 I’m always curious and learning
-- 👯 I’m looking to collaborate
+[![Portfolio](https://img.shields.io/badge/Portfolio-catchshubu.dev-111827?style=for-the-badge)](https://catchshubu.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shubhendukumars-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubhendukumars/)
+[![Email](https://img.shields.io/badge/Email-catchshubu%40gmail.com-C5221F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:catchshubu@gmail.com)
+[![X](https://img.shields.io/badge/X-shubhendukumars-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/shubhendukumars)
 
+---
 
-<details>
- <summary> ✍️ Feel free to reach out at </summary>
- <br/>
- 
- [![Ask Me Anything !](https://img.shields.io/badge/Ask%20me-anything-1abc9c.svg)](https://GitHub.com/sksenapati007)
- 
- <a href = "mailto: catchshubu@gmail.com?subject = Feedback&body = Message" target='_blank'><img src='https://img.shields.io/badge/Gmail %20-%23FF0000?style=for-the-badge&logo=Gmail&logoColor=white' border='0' alt='0-K2-WLMTEx-Lyida7-OR'/></a> <a href='https://www.linkedin.com/in/shubhendukumars/' target='_blank'><img src='https://img.shields.io/badge/LinkedIn%20-%230B65C3?style=for-the-badge&logo=linkedin&logoColor=white' border='0' alt='0-K2-WLMTEx-Lyida7-OR'/></a> <a href='https://twitter.com/shubhendukumars' target='_blank'><img src='https://img.shields.io/badge/Twitter%20-%231DA1F2?style=for-the-badge&logo=twitter&logoColor=white' border='0' alt='0-K2-WLMTEx-Lyida7-OR'/></a>
-</details>
+## At work
 
+- **Payments at scale:** built and ran payment systems processing **10K–100K transactions a day**.
+- **Faster queries:** cut query latency by **~80%**.
+- **Lighter auth:** cut authentication overhead by **97%**.
+- **AI orchestration:** coordinated AI workflows across **12 microservices**.
+- **Smart TV:** shipped OTT apps for Samsung Tizen and LG webOS on BBC TAL.
 
-### Spotify Playing 🎧
+## Featured projects
 
-<!-- 
-[[https://spotify-github-profile.vercel.app/api/view.svg?uid=jzqwbe3y9j89bzsmmcocxjk1c&redirect=true][https://spotify-github-profile.vercel.app/api/view.svg?uid=jzqwbe3y9j89bzsmmcocxjk1c&cover_image=true&theme=novatorem)]] -->
-
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=jzqwbe3y9j89bzsmmcocxjk1c&cover_image=true&theme=novatorem&show_offline=false&background_color=5e0f08&interchange=true&bar_color=c23400&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=jzqwbe3y9j89bzsmmcocxjk1c&redirect=true)
-
-<!-- [![spotify-github-profile](https://spotify-github-profile.vercel.app/api/view?uid=jzqwbe3y9j89bzsmmcocxjk1c&cover_image=true&theme=natemoo-re)](https://github.com/kittinan/spotify-github-profile) -->
-<br />
-
-### Languages and Tools:
-
-<div align="center" style="display: flex" >
-<img  alt="VS Code" src="https://img.shields.io/badge/VS%20Code-0B65C3.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-<img  alt="HTML5" src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
-<img  alt="CSS3" src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
-<img  alt="Tailwind CSS" src="https://img.shields.io/badge/tailwindcss-%232990B8.svg?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-<img alt="SASS" src="https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white"/>
-<img  alt="JavaScript" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
-<img  alt="React" src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"/>
-<img  alt="NestJS" src="https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white"/>
-<img  alt="NextJS" src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-<img  alt="TypeScript" src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img  alt="Angular" src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white"/>
-<img  alt="Flutter" src="https://img.shields.io/badge/Flutter-075B9A.svg?style=for-the-badge&logo=flutter&logoColor=60CAF6"/>
-<img  alt="NodeJS" src="https://img.shields.io/badge/node.js-%2343853D.svg?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img  alt="Java" src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img  alt="Python" src="https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white"/>
-<img  alt="C++" src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&ogoColor=white"/>
-<img  alt="Figma" src="https://img.shields.io/badge/figma-%2300000.svg?style=for-the-badge&logo=figma&logoColor=white"/>
-<img  alt="Oracle" src ="https://img.shields.io/badge/oracle-%23F00000.svg?style=for-the-badge&logo=oracle&logoColor=white" />
-<img  alt="MySQL" src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img  alt="MongoDB" src ="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img  alt="Redis" src ="https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white"/>
-<img  alt="Firebase" src ="https://img.shields.io/badge/firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black"/>
-<img  alt="Git" src ="https://img.shields.io/badge/git-%23F1502F.svg?style=for-the-badge&logo=git&logoColor=white"/>
-<img  alt="GitLab" src="https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white"/>
-<img  alt="GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/>
-<img  alt="RabbitMQ" src="https://img.shields.io/badge/rabbitmq-%23F24E1E.svg?style=for-the-badge&logo=rabbitmq&logoColor=white"/>
-</div>
-
-
-<br />
-<br />
-<div align = "center">
- 
- <img src="meditate-mindfulness.gif" width="200px"  />
- 
- ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sksenapati007&theme=dracula)
- 
-</div>
+| Project | What it does | Built with |
+|---|---|---|
+| **[Polygraph](https://github.com/sksenapati007/polygraph)**<br>[Live agent ↗](https://shubu-polygraph-b6vfx.sprites.app) | An AI tester that catches "works on my machine". Every PR boots next to `main` on two throwaway machines. You get a plain-English merge verdict and a link to the machine where it failed. It also reproduces bug reports before anyone triages them. Built for Fly.io Hacksgiving 2026. | TypeScript, Node.js, Fly.io Sprites, open LLMs (Ollama) |
+| **[Sensei](https://github.com/sksenapati007/sensei)**<br>[Live app ↗](https://shubu-sensei-b6vfx.sprites.app) | Learn Linux by fixing a machine that's really broken. Sensei breaks a real server, coaches you with hints based on the commands you ran, grades you, then resets the machine from a snapshot. It has 8 self-tested challenges. | TypeScript, Fly.io Sprites, Playwright, Ollama |
+| **[The Leftover Oracle](https://github.com/sksenapati007/leftover-oracle)**<br>[Try it ↗](https://shubu-oracle-b6vfx.sprites.app) | Photograph your fridge. A vision model invents a real recipe, delivered as prophecy, then texts you in character for days until you cook it. It's one file with no dependencies and passes a WCAG 2.2 AA audit. | Node.js, vision + language models, ntfy |
+| **[Shipwright OS: Harbor](https://github.com/sksenapati007/shipwright-harbor)**<br>[Open Harbor ↗](https://sksenapati007.github.io/shipwright-harbor/) | Custom firmware for the Xteink X4 e-reader. Harbor is a PWA companion app that syncs books, calendar, weather and news over Web Bluetooth. Dock is a store of small Lua apps that install over Wi-Fi, each checked by SHA-256. | Preact, TypeScript, Vite, Web Bluetooth, Lua |
 
 <details>
-<summary> 😇 <b> My Github Stats</b>: </summary>
+<summary><b>Earlier builds</b></summary>
 <br>
-<div align = "center">
 
-  <img  src="https://github-readme-streak-stats.herokuapp.com/?user=sksenapati007&theme=dracula" />  
- 
-![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sksenapati007&theme=dracula)
-![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sksenapati007&theme=dracula)
-![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sksenapati007&theme=dracula)
-![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sksenapati007&theme=dracula)
-<!--  ![](https://github-profile-trophy.vercel.app/?username=sksenapati007) -->
-  
-</div>
+- **[weather-cli](https://github.com/sksenapati007/weather-cli):** a TypeScript CLI and Express API that prints a weather report with ASCII art. [Live on Render](https://weather-cli-mrlm.onrender.com/weather?city=Dubai).
+- **[Expense Tracker](https://github.com/sksenapati007/ExpenseTrackerApp):** a Flutter app with a weekly spending bar chart and a date picker.
+- **[Employee Payroll Manager](https://github.com/sksenapati007/Employee-Mgmt-C-plus-plus):** a menu-driven CRUD console app in C++.
+
 </details>
 
+## Toolbox
 
-## My Workplace Contributions
+**Frontend:** ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
-Currently employed at Cakewalk
+**Backend:** ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
 
-[![Cakewalk Contributions](https://img.shields.io/badge/Cakewalk-Contributions-red)](https://github.com/shubhenducw)
+**Data:** ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+**Product and design:** ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![CSPO](https://img.shields.io/badge/Scrum-CSPO-1F6FEB?style=flat-square) ![WCAG 2.2 AA](https://img.shields.io/badge/Accessibility-WCAG_2.2_AA-2DA44E?style=flat-square)
+
+## Right now
+
+- Building AI agents that do real work on throwaway cloud machines, using Fly.io Sprites and open models.
+
+<details>
+<summary><b>GitHub stats</b></summary>
 <br>
 
-<img width="1226" alt="image" src="https://github.com/sksenapati007/sksenapati007/assets/12647032/57f093b3-2727-4da1-9692-0ccb9396ba6a">
+![GitHub stats for sksenapati007](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sksenapati007&theme=github_dark)
 
+</details>

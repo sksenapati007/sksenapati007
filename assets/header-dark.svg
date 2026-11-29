@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="t d">
+  <title id="t">Shubhendu Kumar Senapati</title>
+  <desc id="d">Product Engineer. Product thinking, interface design and full-stack code.</desc>
+  <rect width="1200" height="240" rx="16" fill="#0d1117"/>
+  <rect x="64" y="64" width="40" height="4" rx="2" fill="#ff7b72"/>
+  <text x="64" y="128" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#f0f6fc" letter-spacing="-1">Shubhendu Kumar Senapati</text>
+  <text x="64" y="172" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" fill="#9198a1"><tspan fill="#ff7b72" font-weight="600">Product Engineer</tspan>  ·  Product  →  Design  →  Code  ·  Dubai, UAE</text>
+  <text x="1136" y="200" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#9198a1">catchshubu.dev</text>
+</svg>
